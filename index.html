@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>Banco</h1>
+        <p>Ahorra y retira tu dinero cuando quieras!</p>
+    </header>
+
+    <main>
+        <div class="col-izq">
+            <!-- el dinero disponible  -->
+            <section id="saldo">
+                <h2>Saldo actual</h2>
+                <p id="dinero">$0</p>
+            </section>
+
+            <!-- historial  -->
+            <section id="history">
+                <h2>Historial</h2>
+                <ul id="historial"></ul>
+            </section>
+        </div>
+
+        <!-- el dinero  -->
+        <section id="seleccion">
+            <h2>Selecciona los billetes y monedas para ingresar tu saldo actual</h2>
+            <p id="montoUsser">$0</p>
+
+            <!-- las monedas y billetes -->
+            <div class="billetes-monedas">
+                <div class="tarjeta" id="m1">
+                    <img src="imagenes/monedaUno.png" alt="1 peso">
+                    <h3>$1</h3>
+                </div>
+                <div class="tarjeta" id="m2">
+                    <img src="imagenes/monedaDos.png" alt="2 pesos">
+                    <h3>$2</h3>
+                </div>
+                <div class="tarjeta" id="m5">
+                    <img src="imagenes/monedaCinco.png" alt="5 pesos">
+                    <h3>$5</h3>
+                </div>
+                <div class="tarjeta" id="m10">
+                    <img src="imagenes/monedaDiez.png" alt="10 pesos">
+                    <h3>$10</h3>
+                </div>
+                <div class="tarjeta" id="b20">
+                    <img src="imagenes/billeteVeinte.png" alt="20 pesos">
+                    <h3>$20</h3>
+                </div>
+                <div class="tarjeta" id="b50">
+                    <img src="imagenes/billeteCincuenta.png" alt="50 pesos">
+                    <h3>$50</h3>
+                </div>
+                <div class="tarjeta" id="b100">
+                    <img src="imagenes/billeteCien.png" alt="100 pesos">
+                    <h3>$100</h3>
+                </div>
+                <div class="tarjeta" id="b200">
+                    <img src="imagenes/billeteDoscientos.png" alt="200 pesos">
+                    <h3>$200</h3>
+                </div>
+                <div class="tarjeta" id="b500">
+                    <img src="imagenes/billeteQuinientos.png" alt="500 pesos">
+                    <h3>$500</h3>
+                </div>
+                <div class="tarjeta" id="b1000">
+                    <img src="imagenes/billeteMil.png" alt="1000 pesos">
+                    <h3>$1000</h3>
+                </div>
+            </div>
+
+            <div class="botones">
+                <input type="button" value="Ahorrar" id="btnAhorrar">
+                <input type="button" value="Retirar" id="btnRetirar">
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 moon :D | Contacto: 90231@alumnos.utleon.edu.mx</p>
+    </footer>
+
+    <script src="js/banco.js"></script>
+</body>
+
+</html>

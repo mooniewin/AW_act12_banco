@@ -1,0 +1,214 @@
+/* pa todo */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* el header */
+header {
+    background-color: #49bbd2;
+    padding: 30px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* el main */
+main {
+    background-color: #e2f8fc;
+    /* ese mero para las tarjetas */
+    flex: 1;
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* columna izquierda para saldo y history */
+.col-izq {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 320px;
+    /* mismo ancho para ambas cajas */
+}
+
+/* para las secciones */
+section {
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+}
+
+/* para la caja de saldo */
+#saldo {
+    text-align: center;
+}
+
+#saldo h2 {
+    color: rgb(47, 170, 194);
+    margin-bottom: 15px;
+}
+
+/* saldo actualizado */
+#dinero {
+    font-size: 2.2em;
+    font-weight: bold;
+}
+
+/* el historial */
+#history h2 {
+    color: rgb(47, 170, 194);
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#historial {
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+#historial li {
+    margin-bottom: 8px;
+    font-size: .95em;
+}
+
+/* caja selección dinero */
+#seleccion {
+    width: 600px;
+}
+
+#seleccion h2 {
+    color: rgb(47, 170, 194);
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* montoo */
+#montoUsser {
+    text-align: right;
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* la seccion del dinero */
+.billetes-monedas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* para q se pongan 2 por fila */
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+/* las tarjetas */
+.tarjeta {
+    background-color: #faf7ff;
+    border-radius: 15px;
+    padding: 15px 10px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+    /* otra animacion */
+    cursor: pointer;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    /*para q se mueva pa arriba*/
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta h3 {
+    color: rgb(47, 170, 194);
+    font-size: 0.8em;
+}
+
+.tarjeta img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 8px;
+    object-fit: contain;
+    /*para que quepa bien y no me la distorsione*/
+}
+
+/* botones */
+
+.botones {
+    display: flex;
+    gap: 15px;
+    /* espacio entre botones */
+    justify-content: center;
+    /* centrados */
+}
+
+#btnAhorrar {
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: rgb(60, 140, 156);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    /* con animacion para uqe se vwa bonita */
+}
+
+#btnAhorrar:hover {
+    background-color: rgb(84, 136, 146);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(88, 227, 255, 0.377);
+}
+
+#btnRetirar {
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: rgb(60, 140, 156);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    /* con animacion para uqe se vwa bonita */
+}
+
+#btnRetirar:hover {
+    background-color: rgb(84, 136, 146);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(88, 227, 255, 0.377);
+}
+
+
+
+/* footer */
+footer {
+    background-color: #49bbd2;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+footer p {
+    font-size: 1.1em;
+}
